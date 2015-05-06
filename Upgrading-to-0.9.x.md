@@ -1,4 +1,4 @@
-## Upgrading to 0.9.x
+## Upgrade Checklist
 
 1. Change your process callbacks moving done to last argument (if you are using a 3 arguments version)
 
