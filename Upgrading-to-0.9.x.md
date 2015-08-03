@@ -32,4 +32,4 @@
 4. Remove all `queue.promote()` calls within your code. Kue will now take care of them himself ;)
 
 
-5. Built-in web app is upgraded to express 0.4
+5. Built-in web app is upgraded to express 4.0
