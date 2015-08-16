@@ -29,7 +29,7 @@
 3. Search indexing is now turned off by default, so if you were using this feature in `0.8.x` you should now add `disableSearch: false` to your kue configuration.
 
 
-4. Remove all `queue.promote()` calls within your code. Kue will now take care of them himself ;)
+4. Remove all `queue.promote()` calls within your code. Kue will now take care of them itself ;)
 
 
 5. Built-in web app is upgraded to express 4.0
